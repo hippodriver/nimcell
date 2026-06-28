@@ -1,0 +1,19 @@
+# Build artifacts
+src/main
+src/main.exe
+nimcache/
+src/nimcache/
+*.o
+*.obj
+
+# Vendored raylib-nim source — atlas populates this on demand via
+# `atlas install`, and the Makefile patches the passL pragma at build time.
+# The atlas lockfile (deps/atlas.config) and cache (deps/.cache/) stay
+# tracked.
+deps/raylib-nim/
+
+# Editor / LSP
+nimlangserver.core
+*.swp
+*.swo
+.DS_Store
